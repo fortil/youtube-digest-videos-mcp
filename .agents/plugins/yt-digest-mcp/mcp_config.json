@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "yt-digest-sqlite": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-sqlite",
+        "--db-path",
+        "data/digests.db"
+      ]
+    }
+  }
+}
